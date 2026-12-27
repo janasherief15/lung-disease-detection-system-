@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "skills": {
+    "design-lab": {
+      "source": "https://github.com/0xdesign/design-plugin",
+      "sourceType": "git",
+      "computedHash": "e7361154d290d1ed92620c38d8572608e8539a6c547d958d47b697739408833d"
+    },
+    "impeccable": {
+      "source": "https://github.com/pbakaus/impeccable",
+      "sourceType": "git",
+      "computedHash": "08bd5bf141cb507f46bd8347890cd985865606f15adf88295ed3a73bc9ad5d96"
+    }
+  }
+}
